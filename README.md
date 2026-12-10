@@ -1,16 +1,25 @@
-## Hi there 👋
+Hi, I'm Claudia! 👋
 
-<!--
-**beingclaudia5-cloud/beingclaudia5-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🐍 Aspiring Python Developer
+📍 Johannesburg, South Africa
+💻 Built 10 Python Projects from scratch in Pydroid
 
-Here are some ideas to get you started:
+### What I'm Learning
+- Python
+- Object-Oriented Programming (OOP)
+- JSON & File Handling
+- Error Handling & Security (Hashing)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### My Projects
+- 🏦 Bank ATM System with PIN login
+- 📚 Library System with due dates
+- 🍔 Restaurant Ordering with VAT & Discounts
+- 🔐 Password Manager with SHA256 hashing
+- 🎓 Student Management System
+- 📈 Stock Tracker
+
+### Let's Connect
+- LinkedIn: https://www.linkedin.com/in/claudia-sidase
+- Instagram: @iam.claudiaxo
+
+Currently building in public - follow my journey!
